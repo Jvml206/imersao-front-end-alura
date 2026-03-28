@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="CSS/style.css">    
+    <title>Netflix</title>
+</head>
+
+<body>
+    <main>
+        <button id="theme-toggle" aria-label="Alternar modo escuro/claro">🌙</button>
+        <h1>Quem está assistindo?</h1>
+        <p>Selecione um perfil para começar</p>
+
+        <section aria-label="Seleção de perfil">
+            <ul class="perfil-lista">
+                <li>
+                    <a href="catalogo/catalogo.html" aria-label="Selecionar Perfil Luna" data-name="Luna" data-img="/assets/perfil_1.jpg">
+                        <figure>
+                            <img src="assets/perfil_1.jpg" alt="Luna, perfil futurista com cabelo azul trançado e interface holográfica">
+                            <figcaption>Luna</figcaption>
+                        </figure>
+                    </a>
+                </li>
+                <li>
+                    <a href="catalogo/catalogo.html" aria-label="Selecionar Perfil Kai" data-name="Kai" data-img="/assets/perfil_2.jpg">
+                        <figure>
+                            <img src="assets/perfil_2.jpg" alt="Kai, perfil urbano com jaqueta preta e luzes de cidade noturna">
+                            <figcaption>Kai</figcaption>
+                        </figure>
+                    </a>
+                </li>
+                <li>
+                    <a href="catalogo/catalogo.html" aria-label="Selecionar Perfil João" data-name="João" data-img="/assets/perfil_3.jpg">
+                        <figure>
+                            <img src="assets/perfil_3.jpg" alt="João, perfil aventurero em ambiente selvagem">
+                            <figcaption>João</figcaption>
+                        </figure>
+                    </a>
+                </li>
+            </ul>
+        </section>
+    </main>
+
+    <footer>
+        <p>© Netflix</p>
+    </footer>
+
+    <script src="JS/index.js"></script>
+    <script src="JS/theme.js"></script>
+</body>
+
+</html>
